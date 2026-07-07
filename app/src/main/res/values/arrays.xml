@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="check_modes">
+        <item>Breach Check (Email)</item>
+        <item>Link Scanner (URL)</item>
+    </string-array>
+</resources>

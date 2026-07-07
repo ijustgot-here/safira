@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Safira</string>
+    <string name="app_tagline">Your Digital Safety Shield</string>
+
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join Safira to stay protected</string>
+    <string name="signup_button">Get Started</string>
+
+    <string name="check_title">Scan a Link</string>
+    <string name="check_subtitle">Check whether a URL is flagged by Google Safe Browsing</string>
+    <string name="url_label">Website URL</string>
+    <string name="url_hint">Enter a URL to scan...</string>
+    <string name="check_button">Check Now</string>
+    <string name="result_label">Result</string>
+
+    <string name="name_label">Full Name</string>
+    <string name="name_hint">Your full name</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_hint">you@example.com</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Create a password</string>
+
+    <string name="link_malicious">Danger: This link is flagged as malicious.</string>
+    <string name="link_safe">Safe. No threats detected for this link.</string>
+
+    <string name="error_empty_input">Please enter a URL to check</string>
+    <string name="error_generic">Error occurred: %1$d</string>
+    <string name="error_message">Error: %1$s</string>
+    <string name="checking">Checking...</string>
+</resources>
